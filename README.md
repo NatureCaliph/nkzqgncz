@@ -36,4 +36,4 @@ Powerful **ChatGPT Apex** AI workspace providing content generation, analysis, a
 
 ## ⚠️ Disclaimer
 > [!CAUTION]
-> This repository is provided for educational and utility purposes only. Use at your own discretion.
+> This repository is provided for educational and utility purposes only. Use at your own discretion. 
